@@ -1,0 +1,19 @@
+{
+  "name": "happy-dog-bites-landing",
+  "version": "1.0.0",
+  "description": "Premium interactive landing page for Happy Dog Bites pet nutrition",
+  "main": "index.html",
+  "keywords": [
+    "dog food",
+    "pet nutrition",
+    "landing page",
+    "interactive",
+    "swiper",
+    "responsive"
+  ],
+  "author": "vldot",
+  "license": "MIT",
+  "dependencies": {
+    "swiper": "^11.0.0"
+  }
+}

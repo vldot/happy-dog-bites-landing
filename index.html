@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Dog Bites - Premium Dog Nutrition</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="swiper-container">
+        <div class="swiper-wrapper">
+            
+            <!-- SLIDE 1 -->
+            <div class="swiper-slide slide slide-1">
+                <div class="slide-content">
+                    <h1 class="slide-title">What makes us different<br>makes them stronger</h1>
+                    
+                    <div class="features-bowl-container">
+                        <!-- Left Features -->
+                        <div class="features-left">
+                            <div class="feature-card">
+                                <div class="feature-icon">
+                                    <img src="public/food.svg" alt="Real Food Icon">
+                                </div>
+                                <h3 class="feature-title">Real Food</h3>
+                                <p class="feature-description">Wholesome recipes for dogs with real meat and veggies.</p>
+                            </div>
+
+                            <div class="feature-card">
+                                <div class="feature-icon">
+                                    <img src="public/ingredient.svg" alt="Premium Ingredient Icon">
+                                </div>
+                                <h3 class="feature-title">Premium Ingredient</h3>
+                                <p class="feature-description">Elevating pet care with unmatched safety and quality.</p>
+                            </div>
+                        </div>
+                        
+                        <!-- Bowl with Interactive Slider -->
+                        <div class="bowl-container">
+                            <div class="bowl-wrapper">
+                                <!-- Kibble base layer (always visible) -->
+                                <img src="public/bowl-kibble.png" alt="Happy Dog Bites Kibble" class="bowl-image bowl-base" id="bowlBase">
+                                <!-- Fresh food overlay (revealed by slider) -->
+                                <img src="public/bowl-fresh.png" alt="Happy Dog Bites Fresh Food" class="bowl-image bowl-overlay" id="bowlOverlay">
+                                <!-- Slider divider line with handle -->
+                                <div class="slider-divider" id="sliderDivider">
+                                    <div class="slider-handle">
+                                        <svg width="24" height="24" viewBox="0 0 24 24" fill="white">
+                                            <path d="M15.41 7.41L14 6l-6 6 6 6 1.41-1.41L10.83 12z"/>
+                                            <path d="M8.59 16.59L10 18l6-6-6-6-1.41 1.41L13.17 12z"/>
+                                        </svg>
+                                    </div>
+                                </div>
+                                <input type="range" min="0" max="100" value="50" class="bowl-slider" id="bowlSlider">
+                                <div class="slider-label">← Slide to compare →</div>
+
+                            </div>
+                        </div>
+                        
+                        <!-- Right Features -->
+                        <div class="features-right">
+                            <div class="feature-card">
+                                <div class="feature-icon">
+                                    <img src="public/fresh.svg" alt="Made Fresh Icon">
+                                </div>
+                                <h3 class="feature-title">Made Fresh</h3>
+                                <p class="feature-description">We prioritize maintaining the integrity of whole foods and nutrition.</p>
+                            </div>
+
+                            <div class="feature-card">
+                                <div class="feature-icon">
+                                    <img src="public/vet.svg" alt="Vet Developed Icon">
+                                </div>
+                                <h3 class="feature-title">Vet Developed</h3>
+                                <p class="feature-description">We raise the bar for dog nutrition, surpassing industry expectations.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- CTA Button -->
+                    <button class="cta-button">Get your dog's healthy meal today!</button>
+                    
+                    <!-- Payment Methods -->
+                    <div class="payment-section">
+                        <div class="guarantee-badge">
+                            <svg class="shield-icon" viewBox="0 0 24 24" width="14" height="16">
+                                <path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4z" fill="currentColor"/>
+                                <path d="M10 17l-4-4 1.41-1.41L10 14.17l6.59-6.59L18 9l-8 8z" fill="white"/>
+                            </svg>
+                            <span class="guarantee-text">30-day money back guarantee</span>
+                        </div>
+                        <div class="payment-icons">
+                            <img src="public/paypal.png" alt="PayPal" class="payment-icon" width="39">
+                            <img src="public/visa.png" alt="Visa" class="payment-icon" width="39">
+                            <img src="public/mastercard.png" alt="Mastercard" class="payment-icon" width="39">
+                            <img src="public/applepay.png" alt="Apple Pay" class="payment-icon" width="39">
+                            <img src="public/googlepay.png" alt="Google Pay" class="payment-icon" width="39">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- SLIDE 2 -->
+            <div class="swiper-slide slide slide-2">
+                <div class="slide-content slide-2-content">
+                    <div class="slide-2-main">
+                        <div class="slide-2-text">
+                            <h2 class="slide-title">Nutrition is the foundation for<br>longer, healthier lives in dogs.</h2>
+                            <p class="slide-2-description">
+                                Invest in your dog's future with our scientifically formulated superfood-powered supplements. Give them the nutrition they deserve and watch them thrive with vitality, energy, and the joy of a longer, healthier life.
+                            </p>
+                            
+                            <div class="key-points">
+                                <h3 class="keypoints-title">Key Points:</h3>
+                                
+                                <div class="stat-item">
+                                    <span class="stat-number">97%</span>
+                                    <span class="stat-text">Dogs choose our dog food over leading brands because of its real functional ingredients and delicious flavor.</span>
+                                </div>
+                                
+                                <div class="stat-item">
+                                    <span class="stat-number">84%</span>
+                                    <span class="stat-text">Our dog food provides superior nutrition and a patented probiotic for optimal nutrient absorption.</span>
+                                </div>
+                                
+                                <div class="stat-item">
+                                    <span class="stat-number">92%</span>
+                                    <span class="stat-text">Our dog food's high protein and fat digestibility contribute to ideal stool quality.</span>
+                                </div>
+                            </div>
+                            
+                            <button class="cta-button button-secondary">Give your furry friend the gift of wholesome nutrition</button>
+                        </div>
+                        
+                        <div class="slide-2-image">
+                            <img src="public/product-dog.png" alt="Happy Dog Bites Product with Dog" class="slide-image">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- SLIDE 3 -->
+            <div class="swiper-slide slide slide-3">
+                <div class="slide-content slide-3-content">
+                    
+                    <!-- First Section: Image Left, Content Right -->
+                    <div class="slide-3-section">
+                        <div class="section-image">
+                            <img src="public/dogs-eating.gif" alt="Dogs eating Happy Dog Bites" class="slide-image">
+                        </div>
+                        <div class="section-content">
+                            <h3 class="section-title">Improve overall gastrointestinal health for better nutrient absorption</h3>
+                            <p class="section-description">
+                                Through rigorous scientific studies and consultations with veterinarians, we have created a breakthrough formula exclusively tailored to combat the health challenges prevalent in dogs. A staggering 91% of our customers have reported significant improvements in their dogs' health after incorporating our product into their diet.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Second Section: Content Left, Image Right -->
+                    <div class="slide-3-section">
+                        <div class="section-content">
+                            <h3 class="section-title">Prebiotics nourish the beneficial gut bacteria, supporting digestive health</h3>
+                            <p class="section-description">
+                                Our dog food formula contains carefully selected prebiotics that work in harmony with the gut microbiota, providing the necessary nutrients for the growth and maintenance of beneficial bacteria, ultimately supporting digestive health.
+                            </p>
+                        </div>
+                        <div class="section-image">
+                            <img src="public/kibble.jpg" alt="Happy Dog Bites Kibble" class="slide-image">
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Pagination -->
+        <div class="swiper-pagination"></div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
